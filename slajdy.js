@@ -22,3 +22,13 @@ window.SLIDES = {
     { k: 'Zamknięcie', t: 'Sprawdzalne albo nie', quote: 'AI jest najlepsza tam, gdzie można sprawdzić wynik. Najgorsza tam, gdzie pewność tonu zastępuje weryfikację.', n: 'Zamknięcie: jedna reguła wystarcza — jeśli nie umiesz sprawdzić wyniku w pięć minut, potrzebujesz źródła, nie modelu.' }
   ]
 };
+
+/* --- grafiki (dopięte automatycznie) --- */
+window.SLIDES.slides[0].img = 'img/cover.png';
+window.SLIDES.slides[0].big = true;
+window.SLIDES.slides[3].fig = 'img/ai-granica.svg';
+window.SLIDES.slides[3].cap = 'Postrzępiona granica: podobne zadania po dwóch jej stronach.';
+window.SLIDES.slides[6].fig = 'img/ai-zasady.svg';
+window.SLIDES.slides[6].cap = 'Cztery zasady Mollicka w praktyce handlowca.';
+window.SLIDES.slides[14].fig = 'img/ai-wdrozenie.svg';
+window.SLIDES.slides[14].cap = 'Wdrożenie tygodniami: jedno narzędzie i jedna miara na tydzień.';
