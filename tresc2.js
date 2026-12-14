@@ -166,3 +166,17 @@ Pierwszy kontakt, rozmowa o cenie, odpowiedź na reklamację, decyzja o rabacie.
     ]
   });
 })();
+
+/* --- figury merytoryczne dopięte do modułów --- */
+(function () {
+  var A = window.ACADEMY;
+  var MAP = {
+    '10': ['img/ai-granica.svg', 'Postrzępiona granica możliwości AI.'],
+    '11': ['img/ai-zasady.svg', 'Cztery zasady pracy z AI.'],
+    '12': ['img/ai-wdrozenie.svg', 'Wdrożenie: cztery tygodnie, cztery nawyki.'],
+  };
+  A.parts.forEach(function (p) { p.modules.forEach(function (m) {
+    var e = MAP[m.n]; if (!e) return;
+    m.blocks = (m.blocks || []).concat([{ t: 'img', src: e[0], alt: e[1], cap: e[1] }]);
+  }); });
+})();
