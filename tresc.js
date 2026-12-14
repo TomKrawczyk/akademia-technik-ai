@@ -42,7 +42,7 @@ window.ACADEMY = {
           ],
           quiz: {
             q: 'Które zadanie AI wykona najbezpieczniej?',
-            opts: ['Podanie dokładnej ceny konkurenta', 'Streszczenie twoich notatek ze spotkania', 'Ocena zdolności kredytowej klienta', 'Prognoza cen energii na 2030'],
+            opts: ['Podanie dokładnej ceny konkurenta', 'Streszczenie twoich notatek ze spotkania', 'Ocena zdolności kredytowej klienta', 'Prognoza popytu w branży na 2030'],
             a: 1,
             why: 'Streszczenie materiału, który dostarczyłeś, opiera się na danych wejściowych. Pozostałe wymagają wiedzy zewnętrznej, której model nie ma i którą może wymyślić.'
           }
@@ -55,7 +55,7 @@ window.ACADEMY = {
             { t: 'p', v: 'Prompt to nie pytanie, to brief. Im bardziej przypomina zlecenie dla wykonawcy, tym lepszy wynik. Pięć elementów wystarcza w większości przypadków.' },
             { t: 'h', v: 'Pięć elementów' },
             { t: 'ol', v: [
-              '<b>Rola</b> — „jesteś handlowcem B2B w firmie instalacyjnej”',
+              '<b>Rola</b> — „jesteś handlowcem B2B w firmie wdrożeniowej”',
               '<b>Kontekst</b> — kim jest klient, co wiemy, jaka była rozmowa',
               '<b>Zadanie</b> — jedno konkretne: napisz, streść, wypisz, oceń',
               '<b>Format</b> — długość, struktura, ton, język',
@@ -103,9 +103,9 @@ window.ACADEMY = {
             ] },
             { t: 'h', v: 'Sygnały, których warto szukać' },
             { t: 'ul', v: [
-              'rekrutacje — nowa zmiana, nowa hala, wzrost produkcji',
+              'rekrutacje — nowa zmiana, nowy oddział, wzrost wolumenu',
               'zmiany w zarządzie — nowy decydent, nowe priorytety',
-              'komunikaty o inwestycjach i dotacjach',
+              'komunikaty o inwestycjach i finansowaniu',
               'skargi i opinie — realne problemy operacyjne',
               'sezonowość i struktura zatrudnienia'
             ] },
@@ -137,7 +137,7 @@ window.ACADEMY = {
               '<b>Zakaż frazesów</b> — wypisz je: „dynamicznie”, „kompleksowe rozwiązania”, „w dzisiejszych czasach”, „mam przyjemność”.'
             ] },
             { t: 'h', v: 'Przykład promptu personalizującego' },
-            { t: 'card', v: '„Napisz mail follow-up (max 80 słów, bez emoji, ton rzeczowy). Kontekst: rozmowa z kierownikiem produkcji w firmie X, 4 przestoje w roku po 40 tys. zł, ustaliliśmy wizję lokalną na czwartek. Wklejam dwa moje poprzednie maile — pisz w tym stylu. Nie używaj słów: kompleksowy, dynamiczny, innowacyjny. Zakończ jednym pytaniem.”' },
+            { t: 'card', v: '„Napisz mail follow-up (max 80 słów, bez emoji, ton rzeczowy). Kontekst: rozmowa z kierownikiem operacyjnym w firmie X, 4 przestoje w roku po 40 tys. zł, ustaliliśmy wizję lokalną na czwartek. Wklejam dwa moje poprzednie maile — pisz w tym stylu. Nie używaj słów: kompleksowy, dynamiczny, innowacyjny. Zakończ jednym pytaniem.”' },
             { t: 'warn', v: '<b>Nigdy nie wysyłaj tekstu, którego nie przeczytałeś na głos.</b> Zdania, których nie da się wypowiedzieć bez skrępowania, brzmią w mailu tak samo. Czytanie na głos to najszybszy test.' },
             { t: 'psy', v: '<b>Efekt ujednolicenia:</b> jeśli wszyscy używają tego samego modelu z podobnymi promptami, wszystkie maile stają się podobne. Twoją przewagą jest to, czego model nie ma: konkretna wiedza o kliencie i własny głos.' }
           ],
