@@ -1,0 +1,98 @@
+[
+ {
+  "n": "01",
+  "title": "Co AI realnie potrafi, a czego nie",
+  "file": "01-co-ai-realnie-potrafi-a-czego-nie.mp3",
+  "dur": 123.4,
+  "words": 228,
+  "chunks": 2
+ },
+ {
+  "n": "02",
+  "title": "Struktura promptu",
+  "file": "02-struktura-promptu.mp3",
+  "dur": 141.7,
+  "words": 253,
+  "chunks": 2
+ },
+ {
+  "n": "03",
+  "title": "Research klienta z AI",
+  "file": "03-research-klienta-z-ai.mp3",
+  "dur": 123.1,
+  "words": 243,
+  "chunks": 2
+ },
+ {
+  "n": "04",
+  "title": "Personalizacja bez „AI-slopu”",
+  "file": "04-personalizacja-bez-ai-slopu.mp3",
+  "dur": 135.0,
+  "words": 273,
+  "chunks": 2
+ },
+ {
+  "n": "05",
+  "title": "Analiza rozmów i transkrypcje",
+  "file": "05-analiza-rozmow-i-transkrypcje.mp3",
+  "dur": 135.8,
+  "words": 244,
+  "chunks": 2
+ },
+ {
+  "n": "06",
+  "title": "AI jako partner do treningu",
+  "file": "06-ai-jako-partner-do-treningu.mp3",
+  "dur": 121.5,
+  "words": 241,
+  "chunks": 2
+ },
+ {
+  "n": "07",
+  "title": "Automatyzacja i granice",
+  "file": "07-automatyzacja-i-granice.mp3",
+  "dur": 130.5,
+  "words": 256,
+  "chunks": 2
+ },
+ {
+  "n": "08",
+  "title": "Pięć wdrożeń w 30 dni",
+  "file": "08-piec-wdrozen-w-30-dni.mp3",
+  "dur": 144.7,
+  "words": 277,
+  "chunks": 2
+ },
+ {
+  "n": "09",
+  "title": "Ethan Mollick: co-intelligence",
+  "file": "09-ethan-mollick-co-intelligence.mp3",
+  "dur": 182.2,
+  "words": 391,
+  "chunks": 3
+ },
+ {
+  "n": "10",
+  "title": "Jagged frontier: gdzie AI pomaga, a gdzie szkodzi",
+  "file": "10-jagged-frontier-gdzie-ai-pomaga-a-gdzie-szkodzi.mp3",
+  "dur": 173.8,
+  "words": 331,
+  "chunks": 3
+ },
+ {
+  "n": "11",
+  "title": "Cztery zasady w praktyce handlowca",
+  "file": "11-cztery-zasady-w-praktyce-handlowca.mp3",
+  "dur": 168.3,
+  "words": 343,
+  "chunks": 3
+ },
+ {
+  "n": "12",
+  "title": "Weryfikacja, pomiar i granice",
+  "file": "12-weryfikacja-pomiar-i-granice.mp3",
+  "dur": 162.0,
+  "words": 300,
+  "chunks": 2
+ }
+]

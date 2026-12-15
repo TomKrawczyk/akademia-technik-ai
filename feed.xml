@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Akademia Technik AI</title>
+    <link>https://tomkrawczyk.github.io/akademia-technik-ai/</link>
+    <language>pl</language>
+    <description>Wersja audio akademii: Akademia Technik AI. Lektor AI.</description>
+    <itunes:author>Akademie szkoleniowe</itunes:author>
+    <itunes:summary>Cały materiał akademii czytany przez lektora AI, moduł po module.</itunes:summary>
+    <itunes:image href="https://tomkrawczyk.github.io/akademia-technik-ai/img/cover.png"/>
+    <image><url>https://tomkrawczyk.github.io/akademia-technik-ai/img/cover.png</url><title>Akademia Technik AI</title><link>https://tomkrawczyk.github.io/akademia-technik-ai/</link></image>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Tue, 15 Dec 2026 12:35:21 +0000</lastBuildDate>
+    <item>
+      <title>01 · Co AI realnie potrafi, a czego nie</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/01-co-ai-realnie-potrafi-a-czego-nie.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/01-co-ai-realnie-potrafi-a-czego-nie.mp3" length="987226" type="audio/mpeg"/>
+      <itunes:duration>2:03</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 01 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>02 · Struktura promptu</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/02-struktura-promptu.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/02-struktura-promptu.mp3" length="1134281" type="audio/mpeg"/>
+      <itunes:duration>2:22</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 02 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>03 · Research klienta z AI</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/03-research-klienta-z-ai.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/03-research-klienta-z-ai.mp3" length="984909" type="audio/mpeg"/>
+      <itunes:duration>2:03</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 03 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>04 · Personalizacja bez „AI-slopu”</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/04-personalizacja-bez-ai-slopu.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/04-personalizacja-bez-ai-slopu.mp3" length="1080537" type="audio/mpeg"/>
+      <itunes:duration>2:15</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 04 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>05 · Analiza rozmów i transkrypcje</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/05-analiza-rozmow-i-transkrypcje.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/05-analiza-rozmow-i-transkrypcje.mp3" length="1086678" type="audio/mpeg"/>
+      <itunes:duration>2:16</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 05 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>06 · AI jako partner do treningu</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/06-ai-jako-partner-do-treningu.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/06-ai-jako-partner-do-treningu.mp3" length="972435" type="audio/mpeg"/>
+      <itunes:duration>2:02</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 06 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>07 · Automatyzacja i granice</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/07-automatyzacja-i-granice.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/07-automatyzacja-i-granice.mp3" length="1044047" type="audio/mpeg"/>
+      <itunes:duration>2:10</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 07 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>08 · Pięć wdrożeń w 30 dni</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/08-piec-wdrozen-w-30-dni.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/08-piec-wdrozen-w-30-dni.mp3" length="1158097" type="audio/mpeg"/>
+      <itunes:duration>2:25</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 08 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>09 · Ethan Mollick: co-intelligence</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/09-ethan-mollick-co-intelligence.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/09-ethan-mollick-co-intelligence.mp3" length="1458006" type="audio/mpeg"/>
+      <itunes:duration>3:02</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 09 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>10 · Jagged frontier: gdzie AI pomaga, a gdzie szkodzi</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/10-jagged-frontier-gdzie-ai-pomaga-a-gdzie-szkodzi.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/10-jagged-frontier-gdzie-ai-pomaga-a-gdzie-szkodzi.mp3" length="1391017" type="audio/mpeg"/>
+      <itunes:duration>2:54</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 10 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>11 · Cztery zasady w praktyce handlowca</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/11-cztery-zasady-w-praktyce-handlowca.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/11-cztery-zasady-w-praktyce-handlowca.mp3" length="1346842" type="audio/mpeg"/>
+      <itunes:duration>2:48</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 11 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>12 · Weryfikacja, pomiar i granice</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/12-weryfikacja-pomiar-i-granice.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-technik-ai/dist/audio/12-weryfikacja-pomiar-i-granice.mp3" length="1296341" type="audio/mpeg"/>
+      <itunes:duration>2:42</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 12 akademii Akademia Technik AI, czyta lektor AI.</description>
+    </item>
+  </channel>
+</rss>
